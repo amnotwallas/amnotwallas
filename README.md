@@ -2,7 +2,7 @@
 ```python
 class SoftwareEngineer:
     name     = "Walter Ambriz Reyna"
-    role     = "Backend Engineer · AI Systems · Digital Health"
+    role     = "Backend Engineer · AI Engineer"
     location = "Mexico"
     focus    = ["API Architecture", "LLM Integrations", "Data Pipelines"]
 ```
